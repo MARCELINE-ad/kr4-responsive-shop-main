@@ -5,6 +5,8 @@
 
 ## Основа проекта
 
+Ссылка на сайт: https://marceline-ad.github.io/kr4-responsive-shop-main/
+
 Проект kr4-js-shop создан на основе контрольной работы №3
 kr3-responsive-shop.
 
