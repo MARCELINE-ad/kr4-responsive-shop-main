@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог товаров учебного интернет-магазина Tommy Hilfiger.">
+
+  <title>Каталог товаров — Учебный интернет-магазин</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/kr4.css">
+
+  <script src="js/data.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">
+    Перейти к основному содержимому
+  </a>
+
+  <header>
+    <div class="site-header">
+      <a class="site-logo" href="index.html">ShopProject</a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li>
+            <a href="index.html">Главная</a>
+          </li>
+
+          <li>
+            <a href="catalog.html" aria-current="page">Каталог</a>
+          </li>
+
+          <li>
+            <a href="order.html">Заявка</a>
+          </li>
+
+          <li>
+            <a href="contacts.html">Контакты</a>
+          </li>
+
+          <li>
+            <a href="index.html#advantages">Преимущества</a>
+          </li>
+
+          <li>
+            <a href="index.html#popular">Популярные товары</a>
+          </li>
+
+          <li>
+            <a href="index.html#contacts">Обратная связь</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a>
+      <span>Каталог</span>
+    </nav>
+
+    <section class="section">
+      <h1>Каталог товаров</h1>
+
+      <p>
+        В каталоге представлены товары Tommy Hilfiger.
+        Вы можете искать товары по названию,
+        выбирать категорию и сортировать товары по цене.
+      </p>
+    </section>
+
+    <section class="catalog-layout">
+
+      <!-- Панель фильтров -->
+      <aside class="catalog-filters">
+        <h2>Фильтры товаров</h2>
+
+        <div class="kr4-filter-group">
+          <label for="catalog-search">
+            Поиск товара
+          </label>
+
+          <input
+            id="catalog-search"
+            type="search"
+            placeholder="Например, Классика"
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="kr4-filter-group">
+          <label for="catalog-category">
+            Категория
+          </label>
+
+          <select id="catalog-category">
+            <option value="all">Все товары</option>
+            <option value="polo">Классика</option>
+            <option value="shirts">Полуботинки</option>
+            <option value="bags">Зимняя</option>
+          </select>
+        </div>
+
+        <div class="kr4-filter-group">
+          <label for="catalog-sort">
+            Сортировка
+          </label>
+
+          <select id="catalog-sort">
+            <option value="default">По умолчанию</option>
+            <option value="asc">Сначала дешёвые</option>
+            <option value="desc">Сначала дорогие</option>
+            <option value="name">По названию</option>
+          </select>
+        </div>
+
+        <div class="kr4-filter-group">
+          <label class="kr4-checkbox">
+            <input
+              id="catalog-available"
+              type="checkbox"
+            >
+            Только товары в наличии
+          </label>
+        </div>
+      </aside>
+
+      <!-- Динамический каталог -->
+      <section class="catalog-products">
+        <h2>Список товаров</h2>
+
+        <p
+          class="js-message"
+          aria-live="polite"
+        ></p>
+
+        <p class="product-output"></p>
+
+        <p
+          id="catalog-message"
+          aria-live="polite"
+        ></p>
+
+        <p id="catalog-empty" hidden>
+          По вашему запросу товары не найдены.
+        </p>
+
+        <!-- Карточки создаются через JavaScript -->
+        <div
+          class="products-grid"
+          data-products-container
+        ></div>
+
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 Учебный проект. Все права защищены.
+    </p>
+
+    <p>
+      Дисциплина: Фронтенд и бэкенд разработка
+    </p>
+  </footer>
+</body>
+</html>
